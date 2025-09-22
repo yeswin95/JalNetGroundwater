@@ -1,0 +1,65 @@
+Build a full-stack, production-ready mobile/web application called “JalNet” for real-time groundwater resource evaluation using DWLR (Digital Water Level Recorder) data. The app should look modern, be optimized for performance, and integrate AI features.
+
+🔹 Core Requirements
+
+Frontend (Mobile-first, responsive)
+
+Framework: React Native (for cross-platform mobile) or React.js (with PWA support).
+
+UI/UX: Clean dashboard with maps, charts, and interactive graphs.
+
+Real-time visualization of groundwater levels from DWLR datasets.
+
+Map integration (Leaflet.js / Google Maps API) to display all 5,260 DWLR stations with live data.
+
+Backend (Scalable + API-driven)
+
+Use Python (FastAPI/Flask/Django) for the backend.
+
+REST + WebSocket API for real-time data updates.
+
+Database: PostgreSQL with PostGIS for spatial queries, plus caching (Redis).
+
+Data ingestion pipeline for DWLR sensor data (simulate with mock JSON/CSV datasets if needed).
+
+AI-Powered Features
+
+Forecasting: Use machine learning (Prophet/LSTM) to predict groundwater level trends.
+
+Anomaly Detection: AI to detect abnormal fluctuations (e.g., over-extraction, sudden depletion).
+
+Recharge Estimation: Use AI models to estimate recharge rates dynamically from rainfall + DWLR data.
+
+Decision Support: Summarize insights in natural language (LLM integration, e.g., GPT-4 API).
+
+Key Features
+
+Station-wise dashboards with time-series plots.
+
+Real-time alerts (low groundwater, abnormal drop, recharge spike).
+
+Downloadable reports (PDF/Excel).
+
+User roles: Researcher, Policymaker, General Public.
+
+Multilingual support (English, Hindi, regional languages).
+
+Security & Deployment
+
+User authentication (JWT-based).
+
+Role-based access control.
+
+Deploy backend on Replit/Render/Heroku.
+
+Deploy frontend as mobile app (Expo for React Native) or PWA.
+
+🔹 Deliverables in Hackathon Context
+
+A working demo app with mock DWLR data.
+
+AI models running locally or via cloud APIs.
+
+Documentation (README + API docs).
+
+A short demo mode where users can click through simulated real-time updates.
